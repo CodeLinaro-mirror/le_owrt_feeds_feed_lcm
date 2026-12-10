@@ -3,13 +3,14 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=timingila-rlyeh-security
-PKG_VERSION:=v0.1.0
+PKG_VERSION:=dev_PPW-2716
 SHORT_DESCRIPTION:=Timingila Rlyeh security plugin for Timingila-Rlyeh
 
-PKG_SOURCE:=timingila-rlyeh-security-v0.1.0.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/lcm/plugins/timingila-rlyeh/timingila-rlyeh-security/-/archive/v0.1.0
-PKG_HASH:=fe262c20e78ddc91783ae72976dd51fd05747323705804ded984e955031230d7
-PKG_BUILD_DIR:=$(BUILD_DIR)/timingila-rlyeh-security-v0.1.0
+PKG_SOURCE_PROTO:=git
+PKG_SOURCE_VERSION:=dev_PPW-2716
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/lcm/plugins/timingila-rlyeh/timingila-rlyeh-security.git
+PKG_MIRROR_HASH:=skip
+PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE

@@ -3,13 +3,14 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=cthulhu-capabilities
-PKG_VERSION:=v0.6.0
+PKG_VERSION:=PPW-2863-capabilities-user-roles-upc
 SHORT_DESCRIPTION:=Add capabilities module
 
-PKG_SOURCE:=cthulhu-capabilities-v0.6.0.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/lcm/plugins/cthulhu/cthulhu-capabilities/-/archive/v0.6.0
-PKG_HASH:=0e2fe8f2562689a7ee10bf915a4acd96ce5918a49228f53436708abbca2f0547
-PKG_BUILD_DIR:=$(BUILD_DIR)/cthulhu-capabilities-v0.6.0
+PKG_SOURCE_PROTO:=git
+PKG_SOURCE_VERSION:=PPW-2863-capabilities-user-roles-upc
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/lcm/plugins/cthulhu/cthulhu-capabilities.git
+PKG_MIRROR_HASH:=skip
+PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE

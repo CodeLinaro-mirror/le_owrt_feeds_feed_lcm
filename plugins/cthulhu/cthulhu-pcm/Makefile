@@ -3,13 +3,14 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=cthulhu-pcm
-PKG_VERSION:=v0.5.1
+PKG_VERSION:=PPW-2863-pcm-restore-user-roles
 SHORT_DESCRIPTION:=Add PCM persistence management support
 
-PKG_SOURCE:=cthulhu-pcm-v0.5.1.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/lcm/plugins/cthulhu/cthulhu-pcm/-/archive/v0.5.1
-PKG_HASH:=a52369690861eac8c6ba581bf717a5770d091bc3fa05de1726c958cfb4277167
-PKG_BUILD_DIR:=$(BUILD_DIR)/cthulhu-pcm-v0.5.1
+PKG_SOURCE_PROTO:=git
+PKG_SOURCE_VERSION:=PPW-2863-pcm-restore-user-roles
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/lcm/plugins/cthulhu/cthulhu-pcm.git
+PKG_MIRROR_HASH:=skip
+PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
